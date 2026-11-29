@@ -1,25 +1,26 @@
 {
-  "verze": "5.2.61",
-  "datum": "28. 11. 2026",
-  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.2.61/DataSorter.AI_Setup_v5.2.61.exe",
-  "sha256": "67D3C3FA1935F4078F32617E99DE23808B51B40E1A0A56F082AB2C8596CCB627",
-  "velikost": 2366464,
+  "verze": "5.3.01a",
+  "datum": "29. 11. 2026",
+  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.3.01a/DataSorter.AI_Setup_v5.3.01a.exe",
+  "sha256": "822356A96394E139890EB16D326B8D7DCACB303A1B3743ECC3503BB92BC1CAE1",
+  "velikost": 2361344,
   "stranka": "https://github.com/dosekv/DataSorter.AI/releases/latest",
   "novinky": [
-    "Karty Foto duplicity a Video duplicity (připravujeme)",
-    "Uložit / Načíst práci – přenos rozpracované analýzy na jiný počítač",
-    "Průběhová okna a Živý náhled „vždy nahoře“ s připínáčkem",
-    "Zavřené okno průběhu vrátí klik na stavový řádek",
-    "Vynutit běh analýzy na baterii (pojistka pod 10 %)",
-    "Klikací cesta k fotce v celé obrazovce revize",
-    "Nové ikony, bez jiskřiček; přibalený ChaosGEN.exe"
+    "Zpracuje se jen to, co potvrdíš – jasná čísla „Potvrzeno: X z Y“",
+    "Nové okno O programu: Jádro AI, štítky funkcí, nativně / emulace",
+    "Okno „Co je nového?“ po každé aktualizaci",
+    "Výpis terminálu ve vlastním okně (místo Live konzole)",
+    "Jednotná tlačítka Analyzovat, Revidovat a Zpracovat",
+    "Kratší lišta kláves v celé obrazovce, na malém displeji 2 řádky",
+    "Uložit / Načíst v panýlku ikon, nová ikona programu"
   ],
   "opraveno": [
-    "Fotky s cestou delší než 260 znaků se hlásily jako změněné",
-    "Analýza z režimu, který na druhém PC není, tam přestala platit",
-    "V souhrnu Třídění chybělo „Vymazat zdroj…“",
-    "Šipky ← → v revizi listovaly seznamem skupin",
-    "Průběhová okna se minimalizovala s hlavním oknem",
-    "Popelář při úklidu psal „Prohledávám…“ jako u Náhledu"
+    "Rozdělanou práci už nejde zahodit omylem",
+    "Čistý stůl má jasné potvrzení a restartuje program",
+    "Čeká na přesun ukazuje štítky Duplicity / Série / Smog",
+    "Pod Revizí už si čísla neodporují",
+    "Poloha GPS: česká adresa, Enter = Zapsat, M otevře i zavře mapu",
+    "Méně pípání – zvuk jen po dlouhé úloze nebo chybě",
+    "Červená zůstala jen pro chyby"
   ]
 }
