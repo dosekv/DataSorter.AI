@@ -1,18 +1,23 @@
 {
-  "verze": "5.3.10",
+  "verze": "5.3.21a",
   "datum": "29. 11. 2026",
-  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.3.10/DataSorter.AI_Setup_v5.3.10.exe",
-  "sha256": "E012974297AFD8B970765A292FB2E263D08B38B5D371D68339005D2148DE085F",
-  "velikost": 2401280,
+  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.3.21a/DataSorter.AI_Setup_v5.3.21a.exe",
+  "sha256": "63B27F7F7C161083E7D23DD59B1D92B11F68C9CFC6730F9F8350260E07B3FEE1",
+  "velikost": 2536960,
   "stranka": "https://github.com/dosekv/DataSorter.AI/releases/latest",
   "novinky": [
-    "Hledání duplicit (beta) – přesné kopie bez třídění, přesunout / smazat",
-    "Detekce duplicit v Třídění: kterou kopii ponechat, volitelně i fotky",
-    "Nový souhrn po třídění – čísla, tabulka podle druhu, kopie a poškozené",
-    "Hezčí ikonky vysvětlivek, všude stejně velké"
+    "Video duplicity (BETA): stejné video v jiném formátu či kvalitě – režimy Klapka, Střihač a Režisér, AI na grafice / NPU",
+    "Revize videí ve stejném okně jako u fotek (náhled 4 snímků, štítek „upravená verze“)",
+    "Živý náhled při analýze videí – filmový pás, semafor, počty a odhad času",
+    "Uklizený panel Třídění: pokročilé volby, Spustit + Zastavit vedle sebe",
+    "Detekce duplicit ve vlastním panelu (BETA), souhrn s objemem dat",
+    "Tlačítko „Pokračovat“ v souhrnu úklidu a třídění"
   ],
   "opraveno": [
-    "Přehlednější panel Třídění – jen předvolby výkonu",
-    "Matoucí testovací režim Třídění zrušen"
+    "Deník abnormalit: chyby, varování a pády se zapisují hned (i při pádu aplikace)",
+    "Hlášení chyby (brouček) se uloží celé, s výpisy všech modulů a čitelným terminálem",
+    "Spolehlivější předávání cesty z Popeláře do Třídění",
+    "Souhrn duplicit už není narvaný, malé velikosti v kB",
+    "Okno se při startu zvětší, aby nebyly potřeba posuvníky"
   ]
 }
