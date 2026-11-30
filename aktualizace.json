@@ -1,23 +1,21 @@
 {
-  "verze": "5.3.21a",
-  "datum": "29. 11. 2026",
-  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.3.21a/DataSorter.AI_Setup_v5.3.21a.exe",
-  "sha256": "63B27F7F7C161083E7D23DD59B1D92B11F68C9CFC6730F9F8350260E07B3FEE1",
-  "velikost": 2536960,
+  "verze": "5.4.01b",
+  "datum": "30. 11. 2026",
+  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.4.01b/DataSorter.AI_Setup_v5.4.01b.exe",
+  "sha256": "25951E15976BEA3F73BE8546CF1D9FC10ABAD569CFA929C58F1F2B09FC4FD680",
+  "velikost": 2626560,
   "stranka": "https://github.com/dosekv/DataSorter.AI/releases/latest",
   "novinky": [
-    "Video duplicity (BETA): stejné video v jiném formátu či kvalitě – režimy Klapka, Střihač a Režisér, AI na grafice / NPU",
-    "Revize videí ve stejném okně jako u fotek (náhled 4 snímků, štítek „upravená verze“)",
-    "Živý náhled při analýze videí – filmový pás, semafor, počty a odhad času",
-    "Uklizený panel Třídění: pokročilé volby, Spustit + Zastavit vedle sebe",
-    "Detekce duplicit ve vlastním panelu (BETA), souhrn s objemem dat",
-    "Tlačítko „Pokračovat“ v souhrnu úklidu a třídění"
+    "Přehrávač přímo v Revizi videí: ▶ v dlaždici, P porovná videa skupiny (vedle sebe / přes sebe), i v celé obrazovce",
+    "Které datum je správné?: datum z kopie do videa, které zůstává, + přejmenování a přetřídění; datum jde zadat i ručně (T)",
+    "Ladění jádra AI pro zlepšení a zefektivnění detekce",
+    "FFmpeg si aplikace doinstaluje sama (x64 i ARM64)",
+    "Souhrnné okno po analýze videí (jako u fotek)"
   ],
   "opraveno": [
-    "Deník abnormalit: chyby, varování a pády se zapisují hned (i při pádu aplikace)",
-    "Hlášení chyby (brouček) se uloží celé, s výpisy všech modulů a čitelným terminálem",
-    "Spolehlivější předávání cesty z Popeláře do Třídění",
-    "Souhrn duplicit už není narvaný, malé velikosti v kB",
-    "Okno se při startu zvětší, aby nebyly potřeba posuvníky"
+    "Živý náhled videí se po analýze zavře jako u fotek, promítačka a váhy s filmovými políčky",
+    "Poslední fáze analýzy videí ukazuje průběh („Sestavuji výsledky, čekej prosím“)",
+    "Texty Revize videí, tlačítka Zpracovat s ikonami",
+    "Zápis data a polohy GPS do souborů ve složkách s diakritikou"
   ]
 }
