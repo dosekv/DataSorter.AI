@@ -1,13 +1,15 @@
 {
-  "verze": "5.4.02g",
+  "verze": "5.4.03d",
   "datum": "1. 12. 2026",
-  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.4.02g/DataSorter.AI_Setup_v5.4.02g.exe",
-  "sha256": "058BBED27EE2AE6468C1B767D9431B81EBE0167547FB3EB320F0E2392498FCE5",
-  "velikost": 2652160,
+  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.4.03d/DataSorter.AI_Setup_v5.4.03d.exe",
+  "sha256": "9880F6A7ADC3E6879EC931EAEB3A84A2E8750920F781E8704DB31883BAF4D852",
+  "velikost": 2660352,
   "stranka": "https://github.com/dosekv/DataSorter.AI/releases/latest",
   "novinky": [
+    "Filtr „Dlouhá videa (10+ min)“ (experimentální) v Revizi videí – webináře, podcasty, rozhovory",
     "Panely v třídící konzoli (P, T, M, G) se dalším stiskem stejné klávesy zavřou – fotky i videa",
-    "Porovnání videí (P) se otevírá přes celou obrazovku"
+    "Porovnání videí (P) se otevírá přes celou obrazovku",
+    "Ladění jádra AI – pro zlepšení a zefektivnění detekce"
   ],
   "opraveno": [
     "Oprava distribuce zatížení GPU a CPU na AMD Radeon RX 90XX – analýza videí až 2,4× rychlejší, bitové kopie se počítají jen jednou",
