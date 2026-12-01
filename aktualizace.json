@@ -1,21 +1,17 @@
 {
-  "verze": "5.4.01b",
-  "datum": "30. 11. 2026",
-  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.4.01b/DataSorter.AI_Setup_v5.4.01b.exe",
-  "sha256": "25951E15976BEA3F73BE8546CF1D9FC10ABAD569CFA929C58F1F2B09FC4FD680",
-  "velikost": 2626560,
+  "verze": "5.4.02g",
+  "datum": "1. 12. 2026",
+  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.4.02g/DataSorter.AI_Setup_v5.4.02g.exe",
+  "sha256": "058BBED27EE2AE6468C1B767D9431B81EBE0167547FB3EB320F0E2392498FCE5",
+  "velikost": 2652160,
   "stranka": "https://github.com/dosekv/DataSorter.AI/releases/latest",
   "novinky": [
-    "Přehrávač přímo v Revizi videí: ▶ v dlaždici, P porovná videa skupiny (vedle sebe / přes sebe), i v celé obrazovce",
-    "Které datum je správné?: datum z kopie do videa, které zůstává, + přejmenování a přetřídění; datum jde zadat i ručně (T)",
-    "Ladění jádra AI pro zlepšení a zefektivnění detekce",
-    "FFmpeg si aplikace doinstaluje sama (x64 i ARM64)",
-    "Souhrnné okno po analýze videí (jako u fotek)"
+    "Panely v třídící konzoli (P, T, M, G) se dalším stiskem stejné klávesy zavřou – fotky i videa",
+    "Porovnání videí (P) se otevírá přes celou obrazovku"
   ],
   "opraveno": [
-    "Živý náhled videí se po analýze zavře jako u fotek, promítačka a váhy s filmovými políčky",
-    "Poslední fáze analýzy videí ukazuje průběh („Sestavuji výsledky, čekej prosím“)",
-    "Texty Revize videí, tlačítka Zpracovat s ikonami",
-    "Zápis data a polohy GPS do souborů ve složkách s diakritikou"
+    "Oprava distribuce zatížení GPU a CPU na AMD Radeon RX 90XX – analýza videí až 2,4× rychlejší, bitové kopie se počítají jen jednou",
+    "Analýza videí se už nezasekne na jednom videu – dlouho čtené video se zkusí jinak, případně přeskočí",
+    "Po ručním zastavení analýzy se do deníku abnormalit nezapisují falešné chyby"
   ]
 }
