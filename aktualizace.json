@@ -1,26 +1,21 @@
 {
-  "verze": "5.4.07c",
+  "verze": "5.4.10",
   "datum": "7. 12. 2026",
-  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.4.07c/DataSorter.AI_Setup_v5.4.07c.exe",
-  "sha256": "8008148A68816ED3CA42693963C25C4EFA24ECC5EE36B213D3777D15AC0BFFB4",
-  "velikost": 2830336,
+  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.4.10/DataSorter.AI_Setup_v5.4.10.exe",
+  "sha256": "CF7F1EB384469B8A246D3C5C09A0A6D3D13C0B49A6306AB51C499DD512625646",
+  "velikost": 2864640,
   "stranka": "https://github.com/dosekv/DataSorter.AI/releases/latest",
   "novinky": [
-    "Turbo režim Třídění – rychle podle typu do TURBO_TŘÍDĚNÍ, přesné kopie (SHA256) do _DUPLICITY, přesun jde vrátit; dosavadní třídění se jmenuje „Pokročilé třídění“",
-    "Zkrácené verze, výřezy a sestřihy – kratší video celé obsažené v delším se nabídne ke smazání; skupina „Sestřih vs. zdroj“",
-    "Karta Sestřihy v Revizi videí – časová osa klipů, datum z nejstaršího klipu, seznam zdrojů SESTRIHY",
-    "Kontrolky u videí v Revizi – originál, rozlišení, datový tok, kodek, délka, zvuk, datum; HDR a fps v bublině",
-    "Nové animace v Živém náhledu – filmový pás pod lupou při hledání sestřihů, přemýšlející holka při načítání",
-    "Analýza i na disku jen pro čtení – výsledky a mezipaměť dočasně ve složce DataSorteru",
-    "Rychlejší analýza dlouhých videí – nejdřív rychlé čtení, přesně jen kandidáti na duplicitu"
+    "Nové názvy fotek a videí v Pokročilém třídění – složky Rok\\Měsíc\\Den\\Zařízení, název datum_čas (např. 20230323_142501.jpg), číslo _0000… jen u více souborů ze stejné sekundy",
+    "Turbo: fotky a videa na jedné hromadě ve Fotografie a Video, bez podsložek",
+    "Turbo: volba „Vypnout detekci duplicit SHA256 (rychlejší)“",
+    "Turbo i Pokročilé třídění: volba „Duplicity k originálu“ – kopie vedle originálu jako název-DPL001",
+    "Turbo: rychlé ověření velkých fotek, videí a hudby (nad 100 MB), výchozí zapnuto",
+    "Turbo: rychlejší hledání kopií; u velkého videa okno ukazuje průběh ověřování"
   ],
   "opraveno": [
-    "Rychlejší Třídění velkých archivů – velká videa a MKV se nečtou celá kvůli zápisu data",
-    "Během práce maximální výkon Windows, po skončení se napájení vrátí",
-    "MP4 jen se zvukem se hlásí jako „jen zvuk“, ne jako nečitelné video",
-    "V Revizi videí jsou zase vidět filtry „Různá data“ a „Dlouhá videa“",
-    "Přehlednější výpis úlohy – jen podstatné body a upozornění, rutina a podrobnosti jen do souboru výpisu",
-    "Znovu otevřený Živý náhled nezačíná od nuly",
-    "Ladění jádra AI – pro zlepšení a zefektivnění detekce"
+    "Turbo třídění: hlášení chyby jde uložit i za běhu, okno ukazuje poslední chybu a při dlouhé řadě chyb nebo nedostatku místa na disku se Turbo samo zastaví",
+    "Turbo: „Zastavit“ přeruší i čtení velkého videa",
+    "Po zastavení hledání duplicit aplikace nezůstane viset ve stavu „Zastavuji…“"
   ]
 }
