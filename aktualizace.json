@@ -1,19 +1,26 @@
 {
-  "verze": "5.4.03d",
-  "datum": "1. 12. 2026",
-  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.4.03d/DataSorter.AI_Setup_v5.4.03d.exe",
-  "sha256": "9880F6A7ADC3E6879EC931EAEB3A84A2E8750920F781E8704DB31883BAF4D852",
-  "velikost": 2660352,
+  "verze": "5.4.07c",
+  "datum": "7. 12. 2026",
+  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.4.07c/DataSorter.AI_Setup_v5.4.07c.exe",
+  "sha256": "8008148A68816ED3CA42693963C25C4EFA24ECC5EE36B213D3777D15AC0BFFB4",
+  "velikost": 2830336,
   "stranka": "https://github.com/dosekv/DataSorter.AI/releases/latest",
   "novinky": [
-    "Filtr „Dlouhá videa (10+ min)“ (experimentální) v Revizi videí – webináře, podcasty, rozhovory",
-    "Panely v třídící konzoli (P, T, M, G) se dalším stiskem stejné klávesy zavřou – fotky i videa",
-    "Porovnání videí (P) se otevírá přes celou obrazovku",
-    "Ladění jádra AI – pro zlepšení a zefektivnění detekce"
+    "Turbo režim Třídění – rychle podle typu do TURBO_TŘÍDĚNÍ, přesné kopie (SHA256) do _DUPLICITY, přesun jde vrátit; dosavadní třídění se jmenuje „Pokročilé třídění“",
+    "Zkrácené verze, výřezy a sestřihy – kratší video celé obsažené v delším se nabídne ke smazání; skupina „Sestřih vs. zdroj“",
+    "Karta Sestřihy v Revizi videí – časová osa klipů, datum z nejstaršího klipu, seznam zdrojů SESTRIHY",
+    "Kontrolky u videí v Revizi – originál, rozlišení, datový tok, kodek, délka, zvuk, datum; HDR a fps v bublině",
+    "Nové animace v Živém náhledu – filmový pás pod lupou při hledání sestřihů, přemýšlející holka při načítání",
+    "Analýza i na disku jen pro čtení – výsledky a mezipaměť dočasně ve složce DataSorteru",
+    "Rychlejší analýza dlouhých videí – nejdřív rychlé čtení, přesně jen kandidáti na duplicitu"
   ],
   "opraveno": [
-    "Oprava distribuce zatížení GPU a CPU na AMD Radeon RX 90XX – analýza videí až 2,4× rychlejší, bitové kopie se počítají jen jednou",
-    "Analýza videí se už nezasekne na jednom videu – dlouho čtené video se zkusí jinak, případně přeskočí",
-    "Po ručním zastavení analýzy se do deníku abnormalit nezapisují falešné chyby"
+    "Rychlejší Třídění velkých archivů – velká videa a MKV se nečtou celá kvůli zápisu data",
+    "Během práce maximální výkon Windows, po skončení se napájení vrátí",
+    "MP4 jen se zvukem se hlásí jako „jen zvuk“, ne jako nečitelné video",
+    "V Revizi videí jsou zase vidět filtry „Různá data“ a „Dlouhá videa“",
+    "Přehlednější výpis úlohy – jen podstatné body a upozornění, rutina a podrobnosti jen do souboru výpisu",
+    "Znovu otevřený Živý náhled nezačíná od nuly",
+    "Ladění jádra AI – pro zlepšení a zefektivnění detekce"
   ]
 }
