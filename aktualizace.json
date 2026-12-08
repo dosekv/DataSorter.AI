@@ -1,20 +1,24 @@
 {
-  "verze": "5.4.50",
+  "verze": "5.4.55",
   "datum": "8. 12. 2026",
-  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.4.50/DataSorter.AI_Setup_v5.4.50.exe",
-  "sha256": "7B60888F195A474291E3614040857039495E6924C971A2AE0252DA8629DD16E9",
-  "velikost": 2929152,
+  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.4.55/DataSorter.AI_Setup_v5.4.55.exe",
+  "sha256": "6341ED8BB7F7AAF0B6F94ED64A49E957A69F534F4D974C75EED6A2E703B317FE",
+  "velikost": 2941440,
   "stranka": "https://github.com/dosekv/DataSorter.AI/releases/latest",
   "novinky": [
-    "Karta Přesné duplicity (mezi Popelářem a Tříděním): bitově stejné soubory s rychlým ověřením velkých souborů, okno průběhu a souhrn s Přesunout / Smazat",
+    "Karta Přesné duplicity: bitově stejné soubory v libovolné složce či disku, rychlé ověření velkých souborů, souhrn s Přesunout / Smazat",
     "Průběhová okna jdou kdykoli zavřít a znovu otevřít (i po doběhnutí) – stavový řádek nebo tlačítko Okna úloh; Turbo neblokuje hlavní okno",
-    "Hlášení pro Clauda odkudkoli: ikona v oznamovací oblasti a Ctrl+Alt+B (i při zaseknutém okně), seznam oken, snímek obrazovky a průběžný záznam",
+    "Hlášení pro Clauda odkudkoli: ikona v oznamovací oblasti a Ctrl+Alt+B (i při zaseknutém okně), seznam oken, snímek obrazovky, průběžný záznam",
     "Tlačítko Přeskočit u souboru, který se zpracovává přes 20 s (Turbo, Přesné duplicity, Pokročilé třídění, Video duplicity)",
-    "Duplicity k originálu: kopie -DPL001 si nechá vlastní příponu",
-    "„Jen detekovat duplicity“ se přestěhovalo z Třídění dat na kartu Přesné duplicity"
+    "Kompaktní okno pro menší obrazovky – nižší jednotné boční panely, dlouhé popisy v bublinách",
+    "Popelář: volby pod tlačítky „Co smazat…“ a „Riziková nastavení…“ se souhrnem",
+    "Třídění dat: menší jednořádkové dlaždice; výpis terminálu všude stejně vysoký",
+    "„Jen detekovat duplicity“ se přestěhovalo z Třídění dat na kartu Přesné duplicity",
+    "Duplicity k originálu: kopie -DPL001 si nechá vlastní příponu"
   ],
   "opraveno": [
     "Hláška se už neschová za průběhové okno „vždy nahoře“ (vypadalo to jako zamrzlý program)",
+    "Výpis terminálu ukazuje průběh i u Turba, Přesných duplicit a přesunu kopií",
     "Znovu otevřený Živý náhled Foto duplicit ukáže hned počty na dlaždicích, fázi i průběh",
     "Turbo: seznam smazaného od Popeláře se uloží k logům Turba, ne mezi dokumenty"
   ]
