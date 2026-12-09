@@ -1,15 +1,18 @@
 {
-  "verze": "5.5.7",
-  "datum": "9. 12. 2026",
-  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.5.7/DataSorter.AI_Setup_v5.5.7.exe",
-  "sha256": "A47AEABBEA12065183DE492095E1F7A34360B21113389F920BE694689954500F",
-  "velikost": 3031552,
+  "verze": "5.5.8",
+  "datum": "10. 12. 2026",
+  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.5.8/DataSorter.AI_Setup_v5.5.8.exe",
+  "sha256": "2DAEB7314E4C038DD31CF5ECE652C3C12C5F5DA67226B15726881AA2CB8D0BB8",
+  "velikost": 3052032,
   "stranka": "https://github.com/dosekv/DataSorter.AI/releases/latest",
-  "novinky": [],
+  "novinky": [
+    "Přesné duplicity si pamatují výsledek hledání – po zavření, pádu nebo zrušeném mazání stačí „Načíst uložené“, disk se znovu neprohledává",
+    "Přesné duplicity: po zrušeném nebo částečném mazání či přesunu jde pokračovat tlačítkem „Smazat zbývající“",
+    "Přesné duplicity: volba „Rychle – použít otisky z hledání“ – nezměněné soubory se před smazáním nečtou znovu (velké soubory za sekundy místo minut)"
+  ],
   "opraveno": [
-    "Okno „Co je nového?“ se už neotevírá při každém spuštění, jen jednou po aktualizaci",
-    "Přesné duplicity zvládnou i soubory s cestou delší než 260 znaků",
-    "Analýza fotek je zase rychlá – pojistka volné paměti z 5.5.6 byla zbytečně přísná",
-    "Vedlejší zdroje: cesta vedle názvu disku je na stejné lince a menší"
+    "Mazání kopií ukazuje průběh i u velkých souborů a čas běhu; Zrušit zabere i uprostřed souboru",
+    "Mazání do Koše po dávkách – u velkého počtu souborů výrazně rychlejší",
+    "Čas „hotovo za“ v okně Přesných duplicit už po skončení neroste"
   ]
 }
