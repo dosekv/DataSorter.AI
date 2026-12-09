@@ -1,27 +1,15 @@
 {
-  "verze": "5.5.6",
+  "verze": "5.5.7",
   "datum": "9. 12. 2026",
-  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.5.6beta/DataSorter.AI_Setup_v5.5.6.exe",
-  "sha256": "70DA9BA84ECF5703369E6F16AF6399D4281060A55FDF1DF388DCCED352C2A3E1",
-  "velikost": 3030528,
+  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.5.7/DataSorter.AI_Setup_v5.5.7.exe",
+  "sha256": "A47AEABBEA12065183DE492095E1F7A34360B21113389F920BE694689954500F",
+  "velikost": 3031552,
   "stranka": "https://github.com/dosekv/DataSorter.AI/releases/latest",
-  "novinky": [
-    "BETA: Víc zdrojů – Foto i Video duplicity prohledají víc disků najednou (hlavní zdroj se zlatou korunkou, vedlejší s barevnými čísly; štítky disků ve stejných barvách přímo na náhledech v revizi, filtr „Napříč disky“)",
-    "BETA: Sloučení na hlavní disk – fotky a videa zvlášť z vedlejších disků do stromu hlavního zdroje (Typ\\Rok\\Měsíc\\Den\\Zařízení), ověření SHA-256, smazání v původním umístění; datum a zařízení z roztřídění; vlastní okno průběhu",
-    "Revize ukazuje, kolik skupin zbývá potvrdit na všech kartách, a upozorní na nepotvrzené na jiné kartě",
-    "Zástupce DataSorter.AI i v nabídce Start",
-    "Prázdné složky se po přesunu, sloučení, mazání i v Popeláři mažou vždy",
-    "Popelář maže kopie System Volume Information ze záloh disků (systémové v kořeni disku nechá); Třídění je nepřesouvá do _POSKOZENE",
-    "Zlatá jen pro AI a hlavní zdroj: štítky typu bílé, Live Photo růžový",
-    "Jednotné názvy Zdroj / Hlavní zdroj / Vedlejší zdroje; předávání cest mezi kartami zatím vypnuto",
-    "Popis režimu AI v rozbalené roletce"
-  ],
+  "novinky": [],
   "opraveno": [
-    "Analýza hlídá volnou paměť (méně souběžných procesů, když běží jiné programy)",
-    "Živý náhled: pruh ve fázi „Dotvářím náhledy“ už nestojí na 100 %",
-    "Ladění jádra AI – pro zlepšení a zefektivnění detekce",
-    "Hlášení pro Clauda: plán videí, kontrola víc zdrojů, paměť procesů AI",
-    "Okna úloh: „Zavřít všechna dokončená“, stav „dokončeno“",
-    "Panel Foto duplicit už nemá pod tlačítky prázdné místo"
+    "Okno „Co je nového?“ se už neotevírá při každém spuštění, jen jednou po aktualizaci",
+    "Přesné duplicity zvládnou i soubory s cestou delší než 260 znaků",
+    "Analýza fotek je zase rychlá – pojistka volné paměti z 5.5.6 byla zbytečně přísná",
+    "Vedlejší zdroje: cesta vedle názvu disku je na stejné lince a menší"
   ]
 }
