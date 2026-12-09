@@ -1,25 +1,14 @@
 {
-  "verze": "5.4.55",
-  "datum": "8. 12. 2026",
-  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.4.55/DataSorter.AI_Setup_v5.4.55.exe",
-  "sha256": "6341ED8BB7F7AAF0B6F94ED64A49E957A69F534F4D974C75EED6A2E703B317FE",
-  "velikost": 2941440,
+  "verze": "5.4.56",
+  "datum": "9. 12. 2026",
+  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.4.56/DataSorter.AI_Setup_v5.4.56.exe",
+  "sha256": "F230776D695D76686033839EB16D998AB415B624BBBF5F80DD7B6B5326755101",
+  "velikost": 2939392,
   "stranka": "https://github.com/dosekv/DataSorter.AI/releases/latest",
   "novinky": [
-    "Karta Přesné duplicity: bitově stejné soubory v libovolné složce či disku, rychlé ověření velkých souborů, souhrn s Přesunout / Smazat",
-    "Průběhová okna jdou kdykoli zavřít a znovu otevřít (i po doběhnutí) – stavový řádek nebo tlačítko Okna úloh; Turbo neblokuje hlavní okno",
-    "Hlášení pro Clauda odkudkoli: ikona v oznamovací oblasti a Ctrl+Alt+B (i při zaseknutém okně), seznam oken, snímek obrazovky, průběžný záznam",
-    "Tlačítko Přeskočit u souboru, který se zpracovává přes 20 s (Turbo, Přesné duplicity, Pokročilé třídění, Video duplicity)",
-    "Kompaktní okno pro menší obrazovky – nižší jednotné boční panely, dlouhé popisy v bublinách",
-    "Popelář: volby pod tlačítky „Co smazat…“ a „Riziková nastavení…“ se souhrnem",
-    "Třídění dat: menší jednořádkové dlaždice; výpis terminálu všude stejně vysoký",
-    "„Jen detekovat duplicity“ se přestěhovalo z Třídění dat na kartu Přesné duplicity",
-    "Duplicity k originálu: kopie -DPL001 si nechá vlastní příponu"
+    "Přesné duplicity: kopie jde smazat natrvalo, bez Koše (výchozí zůstává Koš)"
   ],
   "opraveno": [
-    "Hláška se už neschová za průběhové okno „vždy nahoře“ (vypadalo to jako zamrzlý program)",
-    "Výpis terminálu ukazuje průběh i u Turba, Přesných duplicit a přesunu kopií",
-    "Znovu otevřený Živý náhled Foto duplicit ukáže hned počty na dlaždicích, fázi i průběh",
-    "Turbo: seznam smazaného od Popeláře se uloží k logům Turba, ne mezi dokumenty"
+    "Mazání přesných kopií ukazuje průběh hned od začátku"
   ]
 }
