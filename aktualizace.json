@@ -1,18 +1,12 @@
 {
-  "verze": "5.5.8",
+  "verze": "5.5.9",
   "datum": "10. 12. 2026",
-  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.5.8/DataSorter.AI_Setup_v5.5.8.exe",
-  "sha256": "2DAEB7314E4C038DD31CF5ECE652C3C12C5F5DA67226B15726881AA2CB8D0BB8",
-  "velikost": 3052032,
+  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.5.9/DataSorter.AI_Setup_v5.5.9.exe",
+  "sha256": "9721AEB5DC8056090DFFD827322733BA499E04C103F2140663EF5F37551C080A",
+  "velikost": 3051520,
   "stranka": "https://github.com/dosekv/DataSorter.AI/releases/latest",
   "novinky": [
-    "Přesné duplicity si pamatují výsledek hledání – po zavření, pádu nebo zrušeném mazání stačí „Načíst uložené“, disk se znovu neprohledává",
-    "Přesné duplicity: po zrušeném nebo částečném mazání či přesunu jde pokračovat tlačítkem „Smazat zbývající“",
-    "Přesné duplicity: volba „Rychle – použít otisky z hledání“ – nezměněné soubory se před smazáním nečtou znovu (velké soubory za sekundy místo minut)"
+    "Turbo třídění jde spustit i na složku TURBO_TŘÍDĚNÍ – výsledek půjde do nové TURBO_TŘÍDĚNÍ_2 (a dál _3, …)"
   ],
-  "opraveno": [
-    "Mazání kopií ukazuje průběh i u velkých souborů a čas běhu; Zrušit zabere i uprostřed souboru",
-    "Mazání do Koše po dávkách – u velkého počtu souborů výrazně rychlejší",
-    "Čas „hotovo za“ v okně Přesných duplicit už po skončení neroste"
-  ]
+  "opraveno": []
 }
