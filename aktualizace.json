@@ -1,12 +1,13 @@
 {
-  "verze": "5.5.9",
+  "verze": "5.5.10",
   "datum": "10. 12. 2026",
-  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.5.9/DataSorter.AI_Setup_v5.5.9.exe",
-  "sha256": "9721AEB5DC8056090DFFD827322733BA499E04C103F2140663EF5F37551C080A",
-  "velikost": 3051520,
+  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.5.10/DataSorter.AI_Setup_v5.5.10.exe",
+  "sha256": "D80D60EEC175727C4382521B825316FFF530C2F5C1450C1E08F23DB23F36639E",
+  "velikost": 3080192,
   "stranka": "https://github.com/dosekv/DataSorter.AI/releases/latest",
   "novinky": [
-    "Turbo třídění jde spustit i na složku TURBO_TŘÍDĚNÍ – výsledek půjde do nové TURBO_TŘÍDĚNÍ_2 (a dál _3, …)"
+    "Přesné duplicity hledají výrazně rychleji: soubory se čtou v pořadí podle složek (klasický disk), na SSD/NVMe víc najednou",
+    "SHA-256 počítá Windows s hardwarovou podporou procesoru – rychlejší hledání, mazání i Turbo třídění"
   ],
   "opraveno": []
 }
