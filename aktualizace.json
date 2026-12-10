@@ -1,13 +1,18 @@
 {
-  "verze": "5.5.10",
+  "verze": "5.5.13",
   "datum": "10. 12. 2026",
-  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.5.10/DataSorter.AI_Setup_v5.5.10.exe",
-  "sha256": "D80D60EEC175727C4382521B825316FFF530C2F5C1450C1E08F23DB23F36639E",
-  "velikost": 3080192,
+  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.5.13/DataSorter.AI_Setup_v5.5.13.exe",
+  "sha256": "477AC15DCAF62D5ED1106A7186B78326AFD5A64B3316396F04BC1C99EDF5BD49",
+  "velikost": 3089920,
   "stranka": "https://github.com/dosekv/DataSorter.AI/releases/latest",
   "novinky": [
-    "Přesné duplicity hledají výrazně rychleji: soubory se čtou v pořadí podle složek (klasický disk), na SSD/NVMe víc najednou",
-    "SHA-256 počítá Windows s hardwarovou podporou procesoru – rychlejší hledání, mazání i Turbo třídění"
+    "Turbo třídění: výrazně rychlejší přesuny – na cílovou složku se ptá jen jednou na soubor",
+    "Turbo třídění na externích discích exFAT / FAT32: fotky a videa do podsložek po 5 000 – třídění se už postupně nezpomaluje (na NTFS zůstává jedna hromada)",
+    "Turbo třídění: rychlejší i fáze „Procházím zdroj“ – každá složka se čte jen jednou",
+    "Turbo třídění zapisuje do logu souborový systém cíle a rychlost po každých 10 000 souborech",
+    "Přesné duplicity: volba „Rychle“ při mazání platí i pro velká videa a fotky z rychlého ověření – už se před smazáním nečtou celá"
   ],
-  "opraveno": []
+  "opraveno": [
+    "Přesné duplicity: ukazatel už nestojí na 100 % během celého SHA-256 – průběh ve dvou krocích (začátek a konec, pak celé SHA-256) s odhadem času"
+  ]
 }
