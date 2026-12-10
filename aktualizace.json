@@ -1,18 +1,15 @@
 {
-  "verze": "5.5.13",
+  "verze": "5.5.14",
   "datum": "10. 12. 2026",
-  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.5.13/DataSorter.AI_Setup_v5.5.13.exe",
-  "sha256": "477AC15DCAF62D5ED1106A7186B78326AFD5A64B3316396F04BC1C99EDF5BD49",
-  "velikost": 3089920,
+  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.5.14/DataSorter.AI_Setup_v5.5.14.exe",
+  "sha256": "4EC131F957894D07F62D07BE032D6458614C430138F63B1475FF75D69D36E555",
+  "velikost": 3094016,
   "stranka": "https://github.com/dosekv/DataSorter.AI/releases/latest",
   "novinky": [
-    "Turbo třídění: výrazně rychlejší přesuny – na cílovou složku se ptá jen jednou na soubor",
-    "Turbo třídění na externích discích exFAT / FAT32: fotky a videa do podsložek po 5 000 – třídění se už postupně nezpomaluje (na NTFS zůstává jedna hromada)",
-    "Turbo třídění: rychlejší i fáze „Procházím zdroj“ – každá složka se čte jen jednou",
-    "Turbo třídění zapisuje do logu souborový systém cíle a rychlost po každých 10 000 souborech",
-    "Přesné duplicity: volba „Rychle“ při mazání platí i pro velká videa a fotky z rychlého ověření – už se před smazáním nečtou celá"
+    "Přesné duplicity na klasickém disku: soubory do 32 MB se čtou celé hned v prvním kroku – u disků s mnoha kopiemi výrazně rychlejší",
+    "Přesné duplicity: rychlé ověření vzorky pro všechny soubory nad 100 MB (i archivy a takeouty) – velikost + 5 vzorků místo čtení celého souboru; výchozí zapnuto"
   ],
   "opraveno": [
-    "Přesné duplicity: ukazatel už nestojí na 100 % během celého SHA-256 – průběh ve dvou krocích (začátek a konec, pak celé SHA-256) s odhadem času"
+    "Hlášení pro Clauda: klepnutí během ukládání už není „bez odezvy“ – ukáže, v jakém kroku hlášení je; u velkých disků se nezasekne"
   ]
 }
