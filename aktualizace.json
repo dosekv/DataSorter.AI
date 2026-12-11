@@ -1,15 +1,16 @@
 {
-  "verze": "5.5.14",
-  "datum": "10. 12. 2026",
-  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.5.14/DataSorter.AI_Setup_v5.5.14.exe",
-  "sha256": "4EC131F957894D07F62D07BE032D6458614C430138F63B1475FF75D69D36E555",
-  "velikost": 3094016,
+  "verze": "5.5.15",
+  "datum": "11. 12. 2026",
+  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.5.15/DataSorter.AI_Setup_v5.5.15.exe",
+  "sha256": "82BB5174A665BD671BAC43820C438738469021A321AD70CA2D84743FA7C76089",
+  "velikost": 3098624,
   "stranka": "https://github.com/dosekv/DataSorter.AI/releases/latest",
   "novinky": [
-    "Přesné duplicity na klasickém disku: soubory do 32 MB se čtou celé hned v prvním kroku – u disků s mnoha kopiemi výrazně rychlejší",
-    "Přesné duplicity: rychlé ověření vzorky pro všechny soubory nad 100 MB (i archivy a takeouty) – velikost + 5 vzorků místo čtení celého souboru; výchozí zapnuto"
+    "Mazání a přesun kopií v Přesných duplicitách: na disk se ptá jen nezbytně – na externích discích exFAT výrazně rychlejší",
+    "Zefektivnění přímého mazání souborů omezením dotazů na parametry souborů napříč všemi funkcemi v programu"
   ],
   "opraveno": [
-    "Hlášení pro Clauda: klepnutí během ukládání už není „bez odezvy“ – ukáže, v jakém kroku hlášení je; u velkých disků se nezasekne"
+    "Hlášení pro Clauda jde odeslat i během mazání či přesunu – tlačítko přímo v okně průběhu",
+    "Záznam smazaných kopií se ukládá průběžně – přežije i pád nebo ukončení během dlouhého mazání"
   ]
 }
