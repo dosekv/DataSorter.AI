@@ -1,16 +1,12 @@
 {
-  "verze": "5.5.15",
-  "datum": "11. 12. 2026",
-  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.5.15/DataSorter.AI_Setup_v5.5.15.exe",
-  "sha256": "82BB5174A665BD671BAC43820C438738469021A321AD70CA2D84743FA7C76089",
-  "velikost": 3098624,
+  "verze": "5.5.50",
+  "datum": "12. 12. 2026",
+  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.5.50/DataSorter.AI_Setup_v5.5.50.exe",
+  "sha256": "965F88AD8EEDBA83512615660EEEBA2602142F165691D94A9138AB36F9FF8452",
+  "velikost": 3133440,
   "stranka": "https://github.com/dosekv/DataSorter.AI/releases/latest",
-  "novinky": [
-    "Mazání a přesun kopií v Přesných duplicitách: na disk se ptá jen nezbytně – na externích discích exFAT výrazně rychlejší",
-    "Zefektivnění přímého mazání souborů omezením dotazů na parametry souborů napříč všemi funkcemi v programu"
-  ],
+  "novinky": [],
   "opraveno": [
-    "Hlášení pro Clauda jde odeslat i během mazání či přesunu – tlačítko přímo v okně průběhu",
-    "Záznam smazaných kopií se ukládá průběžně – přežije i pád nebo ukončení během dlouhého mazání"
+    "Souborové moduly (Popelář, Přesné duplicity, Turbo a Pokročilé třídění): Optimalizace a opravy chyb."
   ]
 }
