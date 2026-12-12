@@ -1,12 +1,13 @@
 {
-  "verze": "5.5.50",
+  "verze": "5.5.52",
   "datum": "12. 12. 2026",
-  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.5.50/DataSorter.AI_Setup_v5.5.50.exe",
-  "sha256": "965F88AD8EEDBA83512615660EEEBA2602142F165691D94A9138AB36F9FF8452",
-  "velikost": 3133440,
+  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.5.52/DataSorter.AI_Setup_v5.5.52.exe",
+  "sha256": "BAAA4CEF03DC960DFC34FD2D73FCECEEB3C2EFEE3ACF72CE67F5E03C60C16E02",
+  "velikost": 3137536,
   "stranka": "https://github.com/dosekv/DataSorter.AI/releases/latest",
   "novinky": [],
   "opraveno": [
-    "Souborové moduly (Popelář, Přesné duplicity, Turbo a Pokročilé třídění): Optimalizace a opravy chyb."
+    "Popelář se po aktualizaci na 5.5.50 nespustil – opraveno",
+    "Pokročilé třídění po aktualizaci na 5.5.50 nepřesunulo žádný soubor – opraveno"
   ]
 }
